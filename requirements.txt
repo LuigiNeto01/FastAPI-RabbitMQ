@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pika
+pydantic
+sqlalchemy
+python-jose[cryptography]   # para JWT
+passlib[bcrypt]             # para hash de senha
+sqlalchemy                  # ORM
+pymysql                     # driver MySQL
